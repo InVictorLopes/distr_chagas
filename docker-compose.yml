@@ -1,0 +1,7 @@
+services:
+  painel:
+    build: .
+    container_name: chagas
+    restart: unless-stopped
+    ports:
+      - "${PORTA:?defina PORTA no .env}:8000"

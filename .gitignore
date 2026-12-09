@@ -1,0 +1,10 @@
+# ambiente
+.venv/
+.env
+__pycache__/
+*.pyc
+
+# editor / SO
+.Rhistory
+.DS_Store
+Thumbs.db

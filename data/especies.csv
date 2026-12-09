@@ -1,0 +1,66 @@
+especie,genero,n_ufs,n_ufs_tabela,fora_do_brasil,so_no_brasil,infeccao_natural,distribuicao_texto
+Alberprosenia malheiroi,Alberprosenia,1,1,,True,False,Pará.
+Belminus laportei,Belminus,1,1,,True,False,"Pará. Belminus laportei Lent, Jurberg & Carcavallo, 1995"
+Cavernicola lenti,Cavernicola,1,1,,True,True,Amazonas.
+Cavernicola pilosa,Cavernicola,9,7,"Colômbia, Equador, Guiana Francesa, Panamá, Peru e Venezuela",False,True,"Bahia, Espírito Santo, Goiás, Mato Grosso, Mato Grosso do Sul, Minas Gerais, Pará, Paraná e Tocantins."
+Eratyrus mucronatus,Eratyrus,6,5,"Bolívia, Colômbia, Equador, Guatemala, Guiana, Guiana Francesa, Panamá, Peru, Suriname, Trinidad e Venezuela",False,True,"Amazonas, Maranhão, Mato Grosso, Pará, Rondônia e Tocantins."
+Microtriatoma borbai,Microtriatoma,4,4,,True,True,"Goiás, Mato Grosso, Paraná e Rio de Janeiro."
+Microtriatoma trinidadensis,Microtriatoma,3,3,"Bolívia, Colômbia, Guiana Francesa, Peru, Trinidad e Venezuela",False,False,"Mato Grosso, Pará e Tocantins."
+Panstrongylus diasi,Panstrongylus,9,9,Bolívia,False,False,"Bahia, Distrito Federal, Espírito Santo, Goiás, Maranhão, Mato Grosso do Sul, Minas Gerais, São Paulo e Tocantins."
+Panstrongylus geniculatus,Panstrongylus,20,20,"Argentina, Bolívia, Colômbia, Costa Rica, Equador, Guatemala, Guiana, Guiana Francesa, México, Nicarágua, Panamá, Paraguai, Peru, Suriname, Uruguai, Trinidad e Venezuela",False,True,"Acre, Amapá, Amazonas, Bahia, Ceará, Distrito Federal, Espírito Santo, Goiás, Maranhão, Mato Grosso, Mato Grosso do Sul, Minas Gerais, Pará, Paraná, Piauí, Rio de Janeiro, Rondônia, Roraima, São Paulo e Tocantins."
+Panstrongylus guentheri,Panstrongylus,1,1,"Argentina, Bolívia, Paraguai e Uruguai",False,True,Mato Grosso do Sul.
+Panstrongylus lenti,Panstrongylus,2,1,,True,False,"Bahia, Goiás."
+Panstrongylus lignarius,Panstrongylus,4,4,"Equador, Peru, Guiana, Guiana Francesa, Suriname e Venezuela",False,True,"Amazonas, Maranhão, Pará e Tocantins."
+Panstrongylus lutzi,Panstrongylus,9,9,,True,True,"Alagoas, Bahia, Ceará, Minas Gerais, Paraíba, Pernambuco, Piauí, Rio Grande do Norte e Sergipe."
+Panstrongylus megistus,Panstrongylus,22,22,"Argentina, Bolívia, Paraguai e Uruguai",False,True,"Alagoas, Bahia, Ceará, Distrito Federal, Espírito Santo, Goiás, Maranhão, Mato Grosso do Sul, Mato Grosso, Minas Gerais, Pará (registro histórico, a espécie não foi mas capturada neste estado), Paraíba, Paraná, Pernambuco, Piauí, Rio de Janeiro, Rio Grande do Norte, Rio Grande do Sul, Santa Catarina, São Paulo, Sergipe e Tocantins."
+Panstrongylus rufotuberculatus,Panstrongylus,3,3,"Argentina, Bolívia, Colômbia, Costa Rica, Equador, Guiana Francesa, México, Panamá, Peru e Venezuela",False,True,"Amazonas, Pará, Mato Grosso."
+Panstrongylus tupynambai,Panstrongylus,1,1,Uruguai,False,True,Rio Grande do Sul.
+Parabelminus carioca,Parabelminus,1,1,,True,True,Rio de Janeiro.
+Parabelminus yurupucu,Parabelminus,1,1,,True,False,Bahia.
+Psammolestes coreodes,Psammolestes,2,2,"Argentina, Bolívia e Paraguai",False,True,Mato Grosso e Mato Grosso do Sul.
+Psammolestes tertius,Psammolestes,14,14,Peru (Cabrera 2006),False,True,"Alagoas, Bahia, Ceará, Distrito Federal, Goiás, Mato Grosso, Maranhão, Minas Gerais, Pará (um registro, a espécie não foi mais capturada neste estado. A ocorrência ocasional poderia ser resultante de dispersão passiva por pássaros), Paraíba, Pernambuco, Piauí, São Paulo e Tocantins."
+Rhodnius amazonicus,Rhodnius,1,1,"Guiana Francesa (Cacao, Saul)",False,False,Amazonas.
+Rhodnius brethesi,Rhodnius,1,1,Venezuela,False,True,Amazonas.
+Rhodnius domesticus,Rhodnius,7,7,,True,True,"Bahia, Espírito Santo, Minas Gerais, Rio de Janeiro, Pa raná, Santa Catarina e São Paulo."
+Rhodnius milesi,Rhodnius,1,1,,True,True,Pará.
+Rhodnius montenegrensis,Rhodnius,1,1,,True,True,Rondônia.
+Rhodnius nasutus,Rhodnius,7,7,,True,True,"Bahia, Ceará, Maranhão, Paraíba, Pernambuco, Piauí e Rio Grande do Norte."
+Rhodnius neglectus,Rhodnius,13,13,,True,True,"Bahia, Distrito Federal, Goiás, Maranhão, Mato Grosso, Mato Grosso do Sul, Minas Gerais, Paraíba, Pernambuco, Paraná, Piauí, São Paulo e Tocantins."
+Rhodnius paraensis,Rhodnius,2,2,Guiana Francesa,False,True,Amazonas e Pará
+Rhodnius pictipes,Rhodnius,9,9,"Belize, Colômbia, Equador, Guiana, Guiana Francesa, Peru, Suriname, Trinidad e Venezuela",False,True,"Amapá, Amazonas, Maranhão, Mato Grosso, Pará, Piauí, Roraima e Tocantins. Segundo Pavan (2009), espécimes encontrados em Rondônia podem ser de uma nova espécie afim de R. pictipes ."
+Rhodnius robustus,Rhodnius,9,10,"Bolívia, Colômbia, Equador, Guiana Francesa, Peru e Venezuela",False,True,"Acre, Amapá, Amazonas, Maranhão, Mato Grosso, Pará, Rondônia, Roraima e Tocantins."
+Rhodnius stali,Rhodnius,1,1,Bolívia,False,True,Mato Grosso do Sul.
+Rhodnius zeledoni,Rhodnius,1,1,,True,True,Sergipe.
+Triatoma arthurneivai,Triatoma,1,2,,True,True,Minas Gerais.
+Triatoma baratai,Triatoma,1,1,,True,False,Mato Grosso do Sul.
+Triatoma brasiliensis,Triatoma,11,11,,True,True,"Alagoas, Bahia, Ceará, Goiás, Maranhão, Paraíba, Pernambuco, Piauí, Sergipe, Tocantins e Rio Grande do Norte"
+Triatoma carcavalloi,Triatoma,1,1,,True,True,Rio Grande do Sul.
+Triatoma circummaculata,Triatoma,1,1,"Uruguai. Segundo Lent & Wygodzinsky (1979) a ocorrência dessa espécie na Argentina, especialmente em Córdoba e San Luis é duvidosa",False,True,Rio Grande do Sul.
+Triatoma costalimai,Triatoma,5,4,,True,True,"Bahia, Goiás, Minas Gerais, Mato Grosso e Tocantins"
+Triatoma deaneorum,Triatoma,2,2,,True,True,Mato Grosso e Goiás.
+Triatoma delpontei,Triatoma,1,1,"Argentina, Bolívia, Paraguai e Uruguai",False,True,Rio Grande do Sul.
+Triatoma guazu,Triatoma,1,1,Paraguai,False,True,Mato Grosso
+Triatoma infestans,Triatoma,17,2,"Argentina, Bolívia, Chile, Paraguai, Peru, Uruguai",False,True,"atual, apenas em raros focos residuais no Rio Grande do Sul e Bahia. Antes do sucesso dos programas de controle do Ministério da Saúde: Alagoas, Bahia, Goiás, Maranhão, Mato Grosso, Mato Grosso do Sul, Minas Gerais, Paraná, Paraíba, Pernambuco, Piauí, Rio de Janeiro, Rio Grande do Sul, Santa Catarina, Sergipe, São Paulo e Tocantins."
+Triatoma jatai,Triatoma,1,1,,True,False,Tocantins.
+Triatoma juazeirensis,Triatoma,1,1,,True,True,Bahia
+Triatoma jurbergi,Triatoma,1,1,,True,True,Mato Grosso
+Triatoma klugi,Triatoma,1,1,,True,True,Rio Grande do Sul
+Triatoma lenti,Triatoma,2,2,,True,True,Bahia e Goiás.
+Triatoma maculata,Triatoma,1,1,"Aruba, Bonaire, Curaçao, Colômbia, Guiana, Guiana Francesa, Suriname e Venezuela",False,True,Roraima.
+Triatoma matogrossensis,Triatoma,1,1,,True,True,Mato Grosso do Sul
+Triatoma melanica,Triatoma,1,1,,True,True,Minas Gerais.
+Triatoma melanocephala,Triatoma,5,5,,True,True,"Bahia, Paraíba, Pernambuco, Rio Grande do Norte e Sergipe."
+Triatoma oliveirai,Triatoma,1,1,,True,True,Rio Grande do Sul.
+Triatoma petrocchiae,Triatoma,5,4,,True,True,"Bahia, Ceará, Paraíba, Pernambuco e Rio Grande do Norte."
+Triatoma pintodiasi,Triatoma,1,1,,True,False,Rio Grande do Sul.
+Triatoma platensis,Triatoma,1,1,"Argentina, Bolívia, Paraguai e Uruguai",False,True,Rio Grande do Sul.
+Triatoma pseudomaculata,Triatoma,15,15,,True,True,"Alagoas, Bahia, Ceará, Distrito Federal, Goiás, Maranhão, Minas Gerais, Mato Grosso, Mato Grosso do Sul, Paraíba, Pernambuco, Piauí, Rio Grande do Norte, Sergipe e Tocantins."
+Triatoma rubrofasciata,Triatoma,10,10,única espécie de barbeiro considerada cosmopolita (tropicopolita) está dis tribuída por regiões portuárias de diversos países,False,True,"Alagoas, Bahia, Maranhão, Pará, Paraíba, Pernambuco, Rio de Janeiro, Rio Grande do Norte, São Paulo e Sergipe."
+Triatoma rubrovaria,Triatoma,1,1,Argentina e Uruguai,False,True,Rio Grande do Sul.
+Triatoma sherlocki,Triatoma,1,1,,True,True,Bahia.
+Triatoma sordida,Triatoma,13,13,"Argentina, Bolívia, Paraguai e Uruguai",False,True,"Bahia, Goiás, Maranhão, Mato Grosso, Mato Grosso do Sul, Minas Gerais, Paraná, Pernam buco, Piauí, Rio Grande do Sul, Santa Catarina, São Paulo e Tocantins."
+Triatoma tibiamaculata,Triatoma,10,10,,True,True,"Alagoas, Bahia, Espírito Santo, Minas Gerais, Pernambuco, Paraná, Rio de Janeiro, Santa Catarina, São Paulo e Sergipe."
+Triatoma vandae,Triatoma,2,2,,True,True,Mato Grosso e Mato Grosso do Sul.
+Triatoma vitticeps,Triatoma,4,4,,True,True,"Bahia, Espírito Santo, Minas Gerais e Rio de Janeiro."
+Triatoma williami,Triatoma,3,3,,True,True,"Goiás, Mato Grosso e Mato Grosso do Sul."
+Triatoma wygodzinskyi,Triatoma,2,2,,True,True,Minas Gerais e São Paulo.

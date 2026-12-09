@@ -1,0 +1,3 @@
+shiny>=1.8
+pandas>=2.2
+pypdf>=5.0   # só para prep/extrair_pdf.py
